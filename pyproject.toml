@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turf-cv"
+version = "1.0.0"
+description = "Plot-level RGB and multispectral turf image feature extraction."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "opencv-python",
+    "rasterio",
+    "scipy",
+    "scikit-image",
+    "scikit-learn",
+    "PyWavelets",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+learned = [
+    "torch",
+    "transformers",
+    "Pillow",
+]
+
+[project.scripts]
+turfcv = "turf_cv.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

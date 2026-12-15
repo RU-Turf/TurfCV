@@ -1,0 +1,15 @@
+sensor,file_name,target_column,expected_value,description
+rgb,rgb_first_order_red_midrange.tif,rgb_first_order_red_mean,127.5,RGB image with red channel split evenly between 127 and 128.
+rgb,rgb_first_order_green_midrange.tif,rgb_first_order_green_mean,127.5,RGB image with green channel split evenly between 127 and 128.
+rgb,rgb_first_order_blue_midrange.tif,rgb_first_order_blue_mean,127.5,RGB image with blue channel split evenly between 127 and 128.
+rgb,rgb_indices_dgci_midrange.tif,rgb_indices_dgci_mean,0.9944443106651306,RGB image split between two DGCI levels to test the current minimal DGCI mean.
+rgb,rgb_indices_rgbvi_high.tif,rgb_indices_rgb_vegetation_index_mean,1.0,Green-only RGB image where RGBVI reaches its upper vegetation-index response.
+rgb,rgb_segmentation_two_side_hue.tif,rgb_segmentation_gate_high_side_percent,50.0,RGB image with two equal DGCI sides for minimal segmentation high-side percent.
+rgb,rgb_segmentation_two_side_hue.tif,rgb_segmentation_gate_hue_circular_distance_deg,94.00000054750564,RGB image with two hue-separated sides for minimal segmentation hue distance.
+ms,ms_first_order_green_midrange.tif,ms_first_order_green_mean,0.5,Constant MS image with green band equal to 0.5.
+ms,ms_first_order_red_midrange.tif,ms_first_order_red_mean,0.5,Constant MS image with red band equal to 0.5.
+ms,ms_first_order_red_edge_midrange.tif,ms_first_order_red_edge_mean,0.5,Constant MS image with red-edge band equal to 0.5.
+ms,ms_first_order_nir_midrange.tif,ms_first_order_nir_mean,0.5,Constant MS image with NIR band equal to 0.5.
+ms,ms_indices_ndvi_midrange.tif,ms_indices_ndvi_mean,0.0,"Constant MS image where NIR equals red, so NDVI equals 0."
+ms,ms_segmentation_two_side_ndvi.tif,ms_segmentation_gate_high_side_percent,50.0,MS image with two equal NDVI sides for minimal segmentation high-side percent.
+ms,ms_segmentation_two_side_ndvi.tif,ms_segmentation_gate_spectral_distance,2.8284123504830307,MS image with two spectrally separated NDVI sides for minimal segmentation distance.

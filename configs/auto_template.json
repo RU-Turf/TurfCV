@@ -1,0 +1,65 @@
+{
+  "rgb": {
+    "bands": {
+      "red": 1,
+      "green": 2,
+      "blue": 3,
+      "alpha": 4
+    },
+    "dtype_policy": "uint",
+    "feature_profile": "extended",
+    "preprocess": {
+      "straighten": true,
+      "margin_ratio": 0.1
+    },
+    "gsd": {
+      "override_cm_per_px": null
+    },
+    "segmentation_gate": {
+      "enabled": true,
+      "apply_mask": false,
+      "delta_e_min": 16.0,
+      "low_side_percent_min": 6.5
+    },
+    "structural": {
+      "scale_basis": "both",
+      "strict": false,
+      "diagnostics_enabled": false,
+      "skip_families": []
+    }
+  },
+  "ms": {
+    "bands": {
+      "green": 1,
+      "red": 2,
+      "red_edge": 3,
+      "nir": 4,
+      "alpha": 5
+    },
+    "dtype_policy": "float",
+    "radiometry": {
+      "units": "unknown",
+      "scale": null
+    },
+    "feature_profile": "extended",
+    "preprocess": {
+      "straighten": true,
+      "margin_ratio": 0.1
+    },
+    "gsd": {
+      "override_cm_per_px": null
+    },
+    "segmentation_gate": {
+      "enabled": true,
+      "apply_mask": false,
+      "spectral_distance_min": 2.65,
+      "nonplant_percent_min": 8.0
+    },
+    "structural": {
+      "scale_basis": "both",
+      "strict": false,
+      "diagnostics_enabled": false,
+      "skip_families": []
+    }
+  }
+}
