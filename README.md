@@ -2,7 +2,7 @@
   <img src="assets/TurfCV_logo_light.png" alt="TurfCV logo" width="720">
 </p>
 
-# TurfCV
+# TurfCV: Drone-native Software for Turfgrass Image Analysis
 
 TurfCV is a configurable turfgrass phenotyping framework and Python command-
 line tool for extracting plot-level features from RGB and multispectral
@@ -56,6 +56,13 @@ are not authoritative geospatial products.
 ## Installation
 
 Python 3.10 or newer is required. A virtual environment is recommended.
+
+First, clone the repository and enter its directory:
+
+```bash
+git clone https://github.com/RU-Turf/TurfCV.git
+cd TurfCV
+```
 
 ### Linux or macOS
 
@@ -338,10 +345,6 @@ TurfCV is intended to support reproducible analysis. For a documented run:
 - Retain the generated log and diagnostic tables when appropriate.
 - Use the schema command to record the expected feature set.
 
-Do not commit credentials, private data, machine-specific paths, or accidental
-generated outputs. The included proof datasets are intentionally small and do
-not represent the publication-scale imagery used in historical validation.
-
 ## Project status and license
 
 TurfCV is research software. It provides feature extraction and analysis
@@ -351,3 +354,9 @@ production deployment system.
 TurfCV is intended to be distributed under the MIT License. The current
 [`LICENSE`](LICENSE) file is a stand-in and contains a placeholder copyright
 holder that must be updated before public release.
+
+## Use of generative AI
+
+TurfCV was manually designed and implemented by the authors, with generative
+AI tools subsequently used to assist with code refinement, implementation of
+additional functionality, debugging, and documentation.
